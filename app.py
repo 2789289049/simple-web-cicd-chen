@@ -41,6 +41,8 @@ HTML = """<!DOCTYPE html>
             <p><span>容器 ID：</span>{{ hostname }}</p>
             <p><span>部署时间：</span>{{ deploy_time }}</p>
             <p><span>环境：</span>{{ environment }}</p>
+            <p><span>姓名：</span>陈娟仪2440664314</p>
+            <p><span>实验日期：</span>2026-06-21</p>
         </div>
     </div>
 </body>
